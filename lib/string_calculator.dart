@@ -13,5 +13,7 @@ return _sum(values);
 
 }
 }
+List<String> _split(String input) =>
+    input.replaceAll('\n', ',').split(',');
 int _sum(List<int> values) =>
     values.fold(0, (sum, n) => sum + n);
