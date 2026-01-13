@@ -1,2 +1,7 @@
-A sample command-line application with an entrypoint in `bin/`, library code
-in `lib/`, and example unit test in `test/`.
+# String Calculator – TDD Kata
+
+Dart implementation of the String Calculator kata built using strict
+RED–GREEN–REFACTOR cycles as part of the Incubyte assessment.
+
+## Run Tests
+dart test
