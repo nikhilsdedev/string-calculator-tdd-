@@ -29,3 +29,11 @@ int _sum(List<int> values) =>
   }
   return ',|\n';
 }
+void _validateNegatives(List<int> values) {
+  final negatives = values.where((n) => n < 0).toList();
+  if (negatives.isNotEmpty) {
+    throw Exception(
+      'negative numbers not allowed ${negatives.join(',')}',
+    );
+  }
+}
