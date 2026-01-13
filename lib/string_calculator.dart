@@ -12,7 +12,9 @@ if (numbers.startsWith('//')) {
 
 final values =
     numbersPart.split(RegExp(delimiter)).map(int.parse).toList();
-return _sum(values);
+    final filtered = values.where((n) => n <= 1000).toList();
+return _sum(filtered);
+
 
 
   //return _sum(values);
