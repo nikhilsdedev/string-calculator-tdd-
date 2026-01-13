@@ -76,5 +76,8 @@ No production code was written without a failing test
 Commit history shows clear incremental evolution of the solution
 
 
-## screenshots/
+## screenshots
+
+<img width="551" height="434" alt="image" src="https://github.com/user-attachments/assets/01a645db-7954-4deb-94f8-d833363815a5" />
+
 <img width="551" height="434" alt="image" src="https://github.com/user-attachments/assets/844c9774-3c6e-454a-a1b5-0c61794f9259" />
