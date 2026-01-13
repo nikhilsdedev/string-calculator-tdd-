@@ -25,7 +25,7 @@ int _sum(List<int> values) =>
     values.fold(0, (sum, n) => sum + n);
     String _extractDelimiter(String input) {
   if (input.startsWith('//')) {
-    return RegExp.escape(input[2]);
+    return RegExp.escape(input[2]); 
   }
   return ',|\n';
 }
