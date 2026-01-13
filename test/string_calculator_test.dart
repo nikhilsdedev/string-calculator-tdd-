@@ -14,4 +14,9 @@ void main() {
   final calculator = StringCalculator();
   expect(calculator.add('1,2'), 3);
 });
+test('multiple numbers return sum', () {
+  final calculator = StringCalculator();
+  expect(calculator.add('1,2,3,4'), 10);
+});
+
 }
