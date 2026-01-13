@@ -42,6 +42,11 @@ test('exception lists all negative numbers', () {
         e.toString().contains('negative numbers not allowed -1,-3'))),
   );
 });
+test('numbers greater than 1000 are ignored', () {
+  final calculator = StringCalculator();
+  expect(calculator.add('2,1001'), 2);
+});
+
 
 
 
