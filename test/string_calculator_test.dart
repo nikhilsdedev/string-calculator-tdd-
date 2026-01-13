@@ -34,6 +34,14 @@ test('negative numbers throw exception', () {
   final calculator = StringCalculator();
   expect(() => calculator.add('-1,2'), throwsException);
 });
+test('exception lists all negative numbers', () {
+  final calculator = StringCalculator();
+  expect(
+    () => calculator.add('-1,-3'),
+    throwsA(predicate((e) =>
+        e.toString().contains('negative numbers not allowed -1,-3'))),
+  );
+});
 
 
 
