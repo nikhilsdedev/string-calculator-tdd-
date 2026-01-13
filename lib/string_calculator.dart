@@ -10,8 +10,9 @@ if (numbers.startsWith('//')) {
   numbersPart = numbers.substring(4);
 }
 
-final values =
-    numbersPart.split(RegExp(delimiter)).map(int.parse).toList();
+final values = _extractNumbers(numbers, delimiter);
+_validateNegatives(values);
+
     final filtered = values.where((n) => n <= 1000).toList();
 return _sum(filtered);
 
@@ -20,6 +21,17 @@ return _sum(filtered);
   //return _sum(values);
 
 }
+}
+List<int> _extractNumbers(String input, String delimiter) {
+  final numbersPart = input.startsWith('//')
+      ? input.substring(input.indexOf('\n') + 1)
+      : input;
+
+  return numbersPart
+      .split(RegExp(delimiter))
+      .where((s) => s.isNotEmpty)
+      .map(int.parse)
+      .toList();
 }
 List<String> _split(String input) =>
     input.replaceAll('\n', ',').split(',');
