@@ -26,5 +26,10 @@ test('newline works as delimiter', () {
   final calculator = StringCalculator();
   expect(calculator.add('1\n2,3'), 6);
 });
+test('custom delimiter is supported', () {
+  final calculator = StringCalculator();
+  expect(calculator.add('//;\n1;2'), 3);
+});
+
 
 }
