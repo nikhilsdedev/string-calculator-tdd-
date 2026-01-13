@@ -77,4 +77,4 @@ Commit history shows clear incremental evolution of the solution
 
 
 ## screenshots/
-![Alt text](image.png)
+<img width="551" height="434" alt="image" src="https://github.com/user-attachments/assets/844c9774-3c6e-454a-a1b5-0c61794f9259" />
